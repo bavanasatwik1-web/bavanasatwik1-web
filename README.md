@@ -3,11 +3,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:3B0764,70:DB2777,100:06B6D4&height=210&section=header&text=B%20Satwik&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Python%20Full%20Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=16" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=E879F9&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Satwik+%F0%9F%91%8B;Python+Full+Stack+Developer;Building+Projects+and+Learning+Every+Day;Exploring+AI+%26+Generative+AI" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=E879F9&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Satwik+%F0%9F%91%8B;Python+Full+Stack+Developer;Building+Projects+Every+Day;Exploring+AI+%26+Generative+AI"/>
 
 <p>
 <img src="https://komarev.com/ghpvc/?username=bavanasatwik1-web&style=for-the-badge&color=7e22ce"/>
-<a href="https://github.com/bavanasatwik1-web?tab=followers"><img src="https://img.shields.io/github/followers/bavanasatwik1-web?style=for-the-badge&color=0891b2"/></a>
+<a href="https://github.com/bavanasatwik1-web?tab=followers">
+<img src="https://img.shields.io/github/followers/bavanasatwik1-web?style=for-the-badge&color=0891b2"/>
+</a>
 </p>
 
 </div>
@@ -20,7 +22,7 @@
 - 🎓 B.Tech Mechanical Engineering graduate from **ANITS**.
 - 💻 Interested in Python Full Stack Development.
 - 🤖 Exploring Artificial Intelligence and Generative AI.
-- 🚀 Passionate about learning new technologies and building projects.
+- 🚀 Passionate about learning technologies and building projects.
 - 📚 Improving my coding and problem-solving skills every day.
 
 ---
@@ -39,13 +41,13 @@
 <img src="https://skillicons.dev/icons?i=django"/>
 </p>
 
-### Databases
+### Database
 
 <p>
 <img src="https://skillicons.dev/icons?i=mysql"/>
 </p>
 
-### Tools
+### Developer Tools
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode"/>
@@ -102,7 +104,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/bavanasatwik1-web/bavanasatwik1-web/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" width="100%"/>
+<img src="https://raw.githubusercontent.com/bavanasatwik1-web/bavanasatwik1-web/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
 
