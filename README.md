@@ -92,15 +92,21 @@
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bavanasatwik1-web&layout=compact&hide_border=true&bg_color=0D1117&title_color=E879F9&text_color=E5E7EB"/>
 
-<br/>
+</div>
 
-<img src="https://streak-stats.demolab.com?user=bavanasatwik1-web&theme=transparent&hide_border=true&background=0D1117&ring=E879F9&fire=FB7185&currStreakLabel=22D3EE&sideLabels=E5E7EB&dates=9CA3AF"/>
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=bavanasatwik1-web&theme=transparent&hide_border=true&background=0D1117&ring=E879F9&fire=FB7185&currStreakLabel=22D3EE&sideLabels=E5E7EB&dates=9CA3AF" width="80%"/>
 
 </div>
 
 ---
 
-## 🐍 My Contribution Snake
+## 🐍 GitHub Contribution Snake
 
 <div align="center">
 
@@ -110,9 +116,7 @@
 
 ---
 
-
-
-## 📈 Contribution Activity
+## 📈 Contribution Activity Graph
 
 <div align="center">
 
@@ -120,6 +124,7 @@
 
 </div>
 
+---
 
 ## 🎯 My Goals
 
