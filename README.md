@@ -120,11 +120,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bavanasatwik1-web&bg_color=0D1117&color=E5E7EB&line=E879F9&point=22D3EE&area=true&hide_border=true" width="98%" alt="GitHub Contribution Activity Graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=bavanasatwik1-web&bg_color=0D1117&color=E5E7EB&line=E879F9&point=22D3EE&area=true&hide_border=true" width="98%" alt="GitHub Contribution Activity Graph"/>
 
 </div>
-
----
 
 ## 🎯 My Goals
 
