@@ -112,13 +112,13 @@
 
 ## 📈 Contribution Activity
 
+## 🐍 My Contribution Snake
+
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bavanasatwik1-web&bg_color=0D1117&color=E5E7EB&line=E879F9&point=22D3EE&area=true&hide_border=true" width="98%"/>
-
+  <img src="https://raw.githubusercontent.com/bavanasatwik1-web/bavanasatwik1-web/output/github-contribution-grid-snake-dark.svg"
+       width="100%"
+       alt="GitHub Contribution Snake"/>
 </div>
-
----
 
 ## 🎯 My Goals
 
